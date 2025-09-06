@@ -54,7 +54,7 @@
     "prepublishOnly": "pnpm clean && pnpm turbo build"
   },
   "dependencies": {
-    "@sentry/nextjs": "^8.33.1",
+    "@sentry/nextjs": "^10.10.0",
     "@sentry/types": "^8.33.1"
   },
   "devDependencies": {
